@@ -7,9 +7,9 @@ def main():
   numbers = inputReader.readNumbers()
   
   numberCalculator = NumberCalculator(numbers)
-  mostCommonNumbers = numberCalculator.determineMostCommonNumbers()
+  leastCommonNumbers = numberCalculator.determineLeastCommonNumbers()
 
-  result = numberCalculator.multiplyNumbers(mostCommonNumbers)
+  result = numberCalculator.multiplyNumbers(leastCommonNumbers)
   print(result)
 
 if __name__ == '__main__':

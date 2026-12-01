@@ -28,6 +28,20 @@ class NumberCalculator:
             mostCommonNumbers.append(number)
 
         return mostCommonNumbers
+
+    def determineLeastCommonNumbers(self) -> [int]:
+        occurences = self._determineOccurences()
+        
+        leastCommonNumbers: [int] = []
+
+        occurencesAscendingOrder = {key: value for key, value in sorted(occurences.items(), key=lambda item: item[1], reverse= False)}
+        for key in occurencesAscendingOrder:
+            if len(leastCommonNumbers) == 3:
+                break
+            number: int = int(key)
+            leastCommonNumbers.append(number)
+
+        return leastCommonNumbers
     
     def multiplyNumbers(self, numbers: int) -> int:
         first: int = numbers[0]
