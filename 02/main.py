@@ -3,13 +3,17 @@ from robot import Robot
 from waypoint_color import WaypointColor
 
 
-def main():
-    inputReader = InputReader('input3.txt')
+def determineDistanceBasedOnInput():
+    inputReader = InputReader('my_input.txt')
     nextWaypoints: [WaypointColor] = inputReader.readNextWaypoints()
     robot = Robot(WaypointColor.RED)
     for nextWaypoint in nextWaypoints:
         robot.move(nextWaypoint)
     print(robot.currentDistance)
+
+
+def main():
+    determineDistanceBasedOnInput()
     
 
 if __name__ == '__main__':
