@@ -8,7 +8,7 @@ def phase1():
 
     gridAnalyzer = GridAnalyzer(gridRows)
     numberOfSquares = gridAnalyzer.calculateNumberOfSquares()
-    print(numberOfSquares)
+    print(f"Number of squares: {numberOfSquares}")
 
 
 def main():
