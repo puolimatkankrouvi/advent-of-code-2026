@@ -1,8 +1,5 @@
 from dataclasses import dataclass
 
-from coordinate import Coordinate
-from position import isTree
-
 
 @dataclass
 class GridAnalyzer:
@@ -11,23 +8,16 @@ class GridAnalyzer:
     _lastRowIndex: int = 0
     _lastColumnIndex: int = 0
 
-    def findTreeCoordinates(self):
-        treeCoordinates: [Coordinate] = []
-
-        for (rowIndex, row) in enumerate(self.gridRows):
-            for (columnIndex, position) in enumerate(row):
-              if isTree(position):
-                treeCoordinates.append(Coordinate(rowIndex, columnIndex))
-
-        _lastRowIndex = rowIndex
-        _lastColumnIndex = columnIndex
-
-        return treeCoordinates
+    def determineLastRowAndColumnIndexes(self):
+        _lastRowIndex = len(self.gridRows)
+        _lastColumnIndex = len(self.gridRows[1])
+        print(_lastRowIndex)
+        print(_lastRowIndex)
         
 
     def calculateNumberOfSquares(self):
         numberOfSquares: int = 0
 
-        treeCoordinates: [Coordinate] = self.findTreeCoordinates()
+        self.determineLastRowAndColumnIndexes()
 
         return numberOfSquares
