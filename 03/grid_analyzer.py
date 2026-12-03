@@ -8,6 +8,9 @@ from position import isTree
 class GridAnalyzer:
     gridRows: [str]
 
+    _lastRowIndex: int = 0
+    _lastColumnIndex: int = 0
+
     def findTreeCoordinates(self):
         treeCoordinates: [Coordinate] = []
 
@@ -15,6 +18,9 @@ class GridAnalyzer:
             for (columnIndex, position) in enumerate(row):
               if isTree(position):
                 treeCoordinates.append(Coordinate(rowIndex, columnIndex))
+
+        _lastRowIndex = rowIndex
+        _lastColumnIndex = columnIndex
 
         return treeCoordinates
         
