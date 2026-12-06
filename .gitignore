@@ -51,3 +51,15 @@ pip-log.txt
 
 *.txt
 !requirements.txt
+
+# Dependencies
+node_modules/
+
+# Yarn
+# Berry (v2+): ignore cache and local state, but keep shared config
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions

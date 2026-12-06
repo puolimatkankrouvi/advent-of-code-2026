@@ -1,0 +1,11 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/puolimatkankrouvi/advent-of-code-2026.git",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "7.0.2"
+  },
+  "packageManager": "yarn@4.19.0"
+}
