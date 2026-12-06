@@ -9,5 +9,6 @@
     "prettier": "3.10.2",
     "typescript": "7.0.2"
   },
-  "packageManager": "yarn@4.19.0"
+  "packageManager": "yarn@4.19.0",
+  "type": "module"
 }
